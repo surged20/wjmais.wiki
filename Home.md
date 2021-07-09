@@ -1,1 +1,1 @@
-Welcome to the wjmais wiki!
+[[/images/wjmais-repo-cover.jpg]]
